@@ -1,0 +1,99 @@
+=== ls -la ~ ===
+total 31548
+-rw-r--r-- 1 Deeks 197609     6579 Oct 21  2025 -1.14-windows.xml
+drwxr-xr-x 1 Deeks 197609        0 Dec  5 11:46 ./
+drwxr-xr-x 1 Deeks 197609        0 Apr 18  2025 ../
+-rw-r--r-- 1 Deeks 197609    19416 Dec  2 15:10 .bash_history
+drwxr-xr-x 1 Deeks 197609        0 Nov 17 15:27 .copilot/
+-rw-r--r-- 1 Deeks 197609      105 Nov 14 20:15 .gitconfig
+drwxr-xr-x 1 Deeks 197609        0 Nov 10  2025 .idlerc/
+-rw-r--r-- 1 Deeks 197609       26 Nov 14 20:56 .lesshst
+drwxr-xr-x 1 Deeks 197609        0 Nov 27 15:19 .matplotlib/
+drwxr-xr-x 1 Deeks 197609        0 Nov 18 09:27 .vscode/
+drwxr-xr-x 1 Deeks 197609        0 Sep  2 19:21 .vscode-shared/
+drwxr-xr-x 1 Deeks 197609        0 Apr 18  2025 AppData/
+lrwxrwxrwx 1 Deeks 197609       30 Apr 18  2025 Application Data -> /c/Users/Deeks/AppData/Roaming/
+drwxr-xr-x 1 Deeks 197609        0 Apr 18  2025 Contacts/
+lrwxrwxrwx 1 Deeks 197609       58 Apr 18  2025 Cookies -> /c/Users/Deeks/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 Deeks 197609        0 Sep  2 19:21 Desktop/
+drwxr-xr-x 1 Deeks 197609        0 Dec  5 11:45 DeveloperPortfolio/
+drwxr-xr-x 1 Deeks 197609        0 Nov 30 12:04 Documents/
+drwxr-xr-x 1 Deeks 197609        0 Dec  5 11:58 Downloads/
+drwxr-xr-x 1 Deeks 197609        0 Apr 18  2025 Favorites/
+drwxr-xr-x 1 Deeks 197609        0 Apr 18  2025 Links/
+lrwxrwxrwx 1 Deeks 197609       28 Apr 18  2025 Local Settings -> /c/Users/Deeks/AppData/Local/
+drwxr-xr-x 1 Deeks 197609        0 Apr 18  2025 Music/
+lrwxrwxrwx 1 Deeks 197609       24 Apr 18  2025 My Documents -> /c/Users/Deeks/Documents/
+-rw-r--r-- 1 Deeks 197609 20709376 Dec  4 21:29 NTUSER.DAT
+-rw-r--r-- 1 Deeks 197609    65536 Jul  7 17:19 NTUSER.DAT{514f93fb-1c50-11f0-8431-bcab7ff8c091}.TM.blf
+-rw-r--r-- 1 Deeks 197609     4096 Jul  5 11:16 NTUSER.DAT{514f93fb-1c50-11f0-8431-bcab7ff8c091}.TM.blf.cnpf
+-rw-r--r-- 1 Deeks 197609   524288 Jul  7 17:19 NTUSER.DAT{514f93fb-1c50-11f0-8431-bcab7ff8c091}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 Deeks 197609     4096 Jul  5 11:16 NTUSER.DAT{514f93fb-1c50-11f0-8431-bcab7ff8c091}.TMContainer00000000000000000001.regtrans-ms.cnpf
+-rw-r--r-- 1 Deeks 197609   524288 Jul  7 17:19 NTUSER.DAT{514f93fb-1c50-11f0-8431-bcab7ff8c091}.TMContainer00000000000000000002.regtrans-ms
+-rw-r--r-- 1 Deeks 197609     4096 Jul  5 11:16 NTUSER.DAT{514f93fb-1c50-11f0-8431-bcab7ff8c091}.TMContainer00000000000000000002.regtrans-ms.cnpf
+lrwxrwxrwx 1 Deeks 197609       66 Apr 18  2025 NetHood -> /c/Users/Deeks/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 Deeks 197609        0 Dec  5 11:21 OneDrive/
+drwxr-xr-x 1 Deeks 197609        0 Jul 20 10:53 Pictures/
+lrwxrwxrwx 1 Deeks 197609       66 Apr 18  2025 PrintHood -> /c/Users/Deeks/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+lrwxrwxrwx 1 Deeks 197609       55 Apr 18  2025 Recent -> /c/Users/Deeks/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 Deeks 197609        0 Apr 18  2025 Saved Games/
+drwxr-xr-x 1 Deeks 197609        0 Apr 18  2025 Searches/
+lrwxrwxrwx 1 Deeks 197609       55 Apr 18  2025 SendTo -> /c/Users/Deeks/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 Deeks 197609       59 Apr 18  2025 Start Menu -> /c/Users/Deeks/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 Deeks 197609       58 Apr 18  2025 Templates -> /c/Users/Deeks/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 Deeks 197609        0 Mar 14  2026 Videos/
+-rw-r--r-- 1 Deeks 197609      161 Nov 19  2025 abc.dat
+-rw-r--r-- 1 Deeks 197609      179 May 31  2024 area,sphere.py
+-rw-r--r-- 1 Deeks 197609      308 May 17  2024 break file.py
+-rw-r--r-- 1 Deeks 197609      233 Aug 17  2025 chapter 1 type c.py
+-rw-r--r-- 1 Deeks 197609       64 Nov 27 13:32 cleaned_data.csv
+-rw-r--r-- 1 Deeks 197609      149 Jun 13  2025 coding.py
+-rw-r--r-- 1 Deeks 197609    14110 Nov  5 13:12 copy of functions.py
+drwxr-xr-x 1 Deeks 197609        0 Nov 14 19:59 cse103_lab/
+-rw-r--r-- 1 Deeks 197609    19600 Nov 27 14:53 functions.py
+-rw-r--r-- 1 Deeks 197609      333 Jun 17  2025 game.py
+-rw-r--r-- 1 Deeks 197609      296 Jul 18  2025 guess the no.py
+-rw-r--r-- 1 Deeks 197609       65 May 26  2024 id password.py
+-rw-r--r-- 1 Deeks 197609      147 Nov 19  2025 jt.dat
+-rw-r--r-- 1 Deeks 197609      338 May 28  2025 load.py
+-rw-r--r-- 1 Deeks 197609       88 Oct  9  2024 module.py
+-rw-r--r-- 1 Deeks 197609       48 Nov 12 13:37 newone.txt
+-rw-r--r-- 1 Deeks 197609  5182464 Apr 18  2025 ntuser.dat.LOG1
+-rw-r--r-- 1 Deeks 197609  4718592 Apr 18  2025 ntuser.dat.LOG2
+-rw-r--r-- 1 Deeks 197609       20 Apr 18  2025 ntuser.ini
+-rw-r--r-- 1 Deeks 197609       62 Sep 17 09:44 pattern.py
+-rw-r--r-- 1 Deeks 197609      597 Sep  3 13:57 puthon class 1.py
+-rw-r--r-- 1 Deeks 197609       26 Sep  3 13:07 python class 1.py
+-rw-r--r-- 1 Deeks 197609     1603 Nov 27 13:28 pythonwork.py
+-rw-r--r-- 1 Deeks 197609      196 Aug 20  2025 read.py
+-rw-r--r-- 1 Deeks 197609      109 May 24  2024 reberse.py
+-rw-r--r-- 1 Deeks 197609      149 May 24  2024 reverse no.py
+-rw-r--r-- 1 Deeks 197609     5991 Sep 23 15:36 shubham files.py
+-rw-r--r-- 1 Deeks 197609      202 May 17  2025 shubham.py
+-rw-r--r-- 1 Deeks 197609      257 Sep 10 10:00 shubham123.py
+-rw-r--r-- 1 Deeks 197609      281 Aug 20  2025 shudent.dav.py
+-rw-r--r-- 1 Deeks 197609      137 May 21  2024 square.py
+-rw-r--r-- 1 Deeks 197609      196 Aug 20  2025 student.dat
+-rw-r--r-- 1 Deeks 197609      113 Jun 13  2025 table of no.py
+-rw-r--r-- 1 Deeks 197609       89 Sep 21 11:32 table.py
+-rw-r--r-- 1 Deeks 197609        0 Jun  3  2025 testfile.txt
+-rw-r--r-- 1 Deeks 197609       53 Jun  6  2025 testing.py
+-rw-r--r-- 1 Deeks 197609       47 Nov  5  2025 tj.csv
+-rw-r--r-- 1 Deeks 197609       24 Nov  1  2025 tj.txt
+-rw-r--r-- 1 Deeks 197609      166 Sep 10 09:42 tjsjms.py
+-rw-r--r-- 1 Deeks 197609      263 Apr 26  2025 vol.py
+-rw-r--r-- 1 Deeks 197609       84 May 16  2024 while table.py
+-rw-r--r-- 1 Deeks 197609       64 Nov 19  2025 xyz.csv
+-rw-r--r-- 1 Deeks 197609       24 Nov 19  2025 xyz.txt
+-rw-r--r-- 1 Deeks 197609      174 May 19  2025 yguk.py
+=== ps aux | head -10 ===
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1022     654    1022      18412  pty0      197609 12:07:23 /usr/bin/ps
+      654     653     654      20608  pty0      197609 11:25:38 /usr/bin/bash
+     1023     654    1022      19096  pty0      197609 12:07:23 /usr/bin/bash
+      653       1     653      23436  ?         197609 11:25:38 /usr/bin/mintty
+=== df -h ===
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  476G  327G  149G  69% /
+=== free -h ===
+bash: free: command not found
