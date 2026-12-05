@@ -1,0 +1,9 @@
+=== System Information Report ===
+Name: Shubham Bharadwaj | Roll No: 2601010151 | Date: Sat Dec  5 12:09:35 IST 2026
+CPU Model: AMD Ryzen 5 5500U with Radeon Graphics          | Cores: 12
+Memory: Total=7.33 GB, Used=5.41 GB
+Top 3 Processes by CPU Usage:
+     1142    1133    1133        376  pty0      197609 12:09:39 /usr/bin/bash
+     1141    1133    1133      22312  pty0      197609 12:09:39 /usr/bin/ps
+     1133     654    1133       3636  pty0      197609 12:09:35 /usr/bin/bash
+Report generated successfully.
