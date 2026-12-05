@@ -1,30 +1,14 @@
-# Shubham — Developer Portfolio
+# DeveloperPortfolio
 
-> B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2026–2030
+Beginner Developer Ecosystem Portfolio demonstrating skills across Linux, Bash shell scripting, Python API integration, and developer portfolio documentation.
 
----
+## Repository Structure
+- `Linux/`: System profile and Linux command outputs
+- `ShellScripts/`: Bash automation scripts
+- `API/`: Python script calling a public API and saved JSON response
+- `Portfolio/`: Resume PDF, learning roadmap, and LinkedIn screenshot
+- `Screenshots/`: Supporting screenshots across all sections
 
-## Repository Index
-
-| Repository | Description | Tech Stack | Status |
-|------------|-------------|------------|--------|
-| [cse103-lab-LAB3](https://github.com/shubhambharadwaj9876/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/shubhambharadwaj9876/developer-portfolio) | This portfolio index | Markdown | Active |
-
----
-
-## Current Skills
-
-Python [█████░░░░░] 50%
-Linux / Bash [████░░░░░░] 40%
-Git / GitHub [█████░░░░░] 50%
-
----
-
-## Learning Roadmap
-
-See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
-
-## Progress Tracker
-
-See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
+## How to Run
+1. Run the shell scripts inside `ShellScripts/` using Bash.
+2. Run `python API/fetch_data.py` to update `API/response.json`.

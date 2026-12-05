@@ -1,0 +1,8 @@
+/c/Users/Deeks/DeveloperPortfolio
+total 36
+drwxr-xr-x 1 Deeks 197609 0 Dec  5 11:34 ./
+drwxr-xr-x 1 Deeks 197609 0 Dec  5 11:34 ../
+drwxr-xr-x 1 Deeks 197609 0 Dec  5 11:35 Linux/
+drwxr-xr-x 1 Deeks 197609 0 Dec  5 11:31 ShellScripts/
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  476G  327G  150G  69% /
