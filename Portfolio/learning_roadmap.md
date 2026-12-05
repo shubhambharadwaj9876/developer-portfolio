@@ -1,16 +1,13 @@
-# Learning Roadmap
+# Learning Roadmap — Shubham Bharadwaj
 
-## Foundations (Completed)
-- Python basics, loops, functions, and file handling
-- HTML, CSS, and JavaScript fundamentals
-- Git basics and GitHub repository management
+## Semester 1 (Current)
+- **Skills Learned:** Python basics, HTML5, CSS3, JavaScript fundamentals, basic SQL, Linux terminal commands, Bash shell scripting, Git/GitHub workflow, and REST API/JSON inspection.
+- **Tools Used:** Visual Studio Code, Python IDLE, Git Bash, Git, GitHub, and Netlify.
+- **Milestone:** Completing the `DeveloperPortfolio` capstone project demonstrating Linux system profiling, Bash automation (`sysinfo.sh` and `backup.sh`), API data retrieval, and a live portfolio site.
 
-## Current Focus
-- Linux command line and Bash shell scripting
-- Working with REST APIs and JSON in Python
-- Building clean project documentation and portfolios
+## Semester 2
+- **Next Topics:** Data Structures and Algorithms in Python, relational databases and SQL queries, and structured web development fundamentals.
+- **Target Certification:** Earn a foundational Python or Web/Git certification before the end of Semester 2.
 
-## Next Steps
-- Data structures and algorithms in Python
-- Relational databases and SQL queries
-- Full-stack web development projects
+## Semester 3 Onwards
+- **Specialisation Track:** Full-Stack Web Development (building end-to-end applications with structured frontend interfaces, backend logic, and database integration).
